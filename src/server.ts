@@ -22,6 +22,6 @@ app.get("/", (req, res) => {
 
 app.use(errorMiddleware);
 
-app.listen(env.PORT, () => {
+app.listen(env.PORT, "0.0.0.0", () => {
   console.log(`Servidor rodando na porta ${env.PORT}`);
 });
