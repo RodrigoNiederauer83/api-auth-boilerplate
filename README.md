@@ -53,14 +53,16 @@ A documentação interativa (Swagger UI) lista todas as rotas disponíveis, seus
 
 ## Estrutura do projeto
 
-src/<br>
-├── config/         # configuração de ambiente, Zod/OpenAPI<br>
-├── controllers/    # lógica de cada rota<br>
-├── middlewares/     # autenticação, validação, tratamento de erros<br>
-├── prisma/          # cliente do Prisma<br>
-├── routes/          # definição dos endpoints<br>
-├── schemas/         # schemas Zod (validação + documentação)<br>
-└── server.ts         # ponto de entrada<br>
+```
+src/
+├── config/         # configuração de ambiente, Zod/OpenAPI
+├── controllers/    # lógica de cada rota
+├── middlewares/     # autenticação, validação, tratamento de erros
+├── prisma/          # cliente do Prisma
+├── routes/          # definição dos endpoints
+├── schemas/         # schemas Zod (validação + documentação)
+└── server.ts         # ponto de entrada
+```
 
 ## Usando este projeto como base
 
